@@ -59,10 +59,10 @@ Before diving deep into advanced ML models and statistical analysis, I spent **5
 
 
 
-## What I'm Looking For
+<!-- <div>## What I'm Looking For
 
 I am actively seeking applied roles building, and working with **Agentic** systems, where I can leverage both my advanced data science and software engineering background to deploy highly accurate, robust models that drive impact.
-
+</div> -->
 <!-- <div>
     <img src="./assets/about_me.gif" alt="About Me Terminal GIF"/>
 </div> -->
