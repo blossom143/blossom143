@@ -35,7 +35,7 @@ Before diving deep into advanced ML models and statistical analysis, I spent **5
 
 ## Featured Projects
 ### [Event-Triggered Data Drift Detection and Retraining Pipeline](https://github.com/blossom143/kubeflow-drift-detection-vertex)
-*An event-driven MLOps pipeline that detects data drift on new datasets with TFDV (JS divergence) and retrains, evaluates, and deploys a model only when drift is found, started automatically by a Cloud Storage trigger file.
+* An event-driven MLOps pipeline that detects data drift on new datasets with TFDV (JS divergence) and retrains, evaluates, and deploys a model only when drift is found, started automatically by a Cloud Storage trigger file.
 * **Stack**: Python, Kubeflow Pipelines, GCP: Vertex AI (Pipelines, Model Registry, Endpoints), TFDV
 
 
